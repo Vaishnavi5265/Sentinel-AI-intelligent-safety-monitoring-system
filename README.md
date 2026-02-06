@@ -103,7 +103,3 @@ Edge deployment using TensorFlow Lite
 Cloud-based scalability
 
 Additional threat indicators (motion, text)
-
-Librosa
-
-HTML, CSS, JavaScript
